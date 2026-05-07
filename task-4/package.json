@@ -1,0 +1,19 @@
+{
+  "name": "Assignment",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "start": "node --watch main.js"
+  },
+  "keywords": [
+    "Node.js,Express",
+    "Postman"
+  ],
+  "author": "DiaaEldinHassan",
+  "license": "ISC",
+  "packageManager": "pnpm@10.25.0",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
